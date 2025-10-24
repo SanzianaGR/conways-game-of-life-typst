@@ -89,3 +89,35 @@ BRUHHH, Took me 10 minutes to figure this out. To compute modulo (for example, c
 ```
 
 Where `calc.rem()` is the remainder function from the `calc` library. Not intuitive at all. Okay, because of this, I'm going to skim the docs to get a bird's eye first.
+
+Okay, but because I also want to know how to format reports for uni:
+
+_Italic_ → use underscores
+
+- Numbered lists → start each item with `+`
+
+* Bullet lists → start each item with `-`
+
+Most common formatting elements have their own markup,
+but for everything else you use **functions**.
+
+For example, to add an image:
+
+#image("path.jpg")
+
+If you want a caption, combine the image with a figure:
+
+#figure(
+image("path.jpg"),
+caption: [
+_Write your amazing caption here._
+]
+) <amazing-image>
+
+To reference this figure in the text, use a **label** (`<>`)
+and refer to it with `@`.
+
+Example: “As shown in @amazing-image, ...”
+
+Math expressions go inside `$ ... $`, for example:
+$ hello N*i sum*(i=0)^(N_i) $
